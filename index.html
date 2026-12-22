@@ -194,6 +194,8 @@
       transition: opacity .4s ease, transform .4s ease;
     }
     .company-name.visible { opacity: 1; transform: translateY(0); }
+    .company-name a { color: var(--accent); text-decoration: none; transition: color .2s; }
+    .company-name a:hover { color: var(--accent-dark); }
 
     .company-dates { font-size: .82rem; color: var(--muted); font-weight: 400; white-space: nowrap; }
     .role-list { margin: .25rem 0 1.25rem 0; }
@@ -486,13 +488,14 @@
 
     <div style="margin-bottom:2rem;">
       <div class="company-header">
-        <span class="company-name">Beat-SP, Morgan Hill, CA</span>
+        <span class="company-name"><a href="https://beat-sp.github.io/" target="_blank" rel="noopener">Beat-SP</a>, Morgan Hill, CA</span>
         <span class="company-dates">Aug 2026 – Present</span>
       </div>
       <div class="role-list" style="margin-bottom:.5rem;">
         <div class="role-item">Founder &amp; Builder</div>
       </div>
       <p class="bullet-text">Designing a multi-agent architecture that pulls public market data, computes daily entry/exit signals, and maintains a durable portfolio to empower the younger generation to Save, Invest and Build long-term wealth.</p>
+      <p class="bullet-text" style="margin-top:.35rem;">WIP: <a href="https://beat-sp.github.io/" target="_blank" rel="noopener" style="color:var(--accent);">https://beat-sp.github.io/</a></p>
     </div>
 
     <div class="company-header">
@@ -508,8 +511,19 @@
     <div class="bullets">
       <h3 class="bullet-group-title fade-in">Generative AI &amp; Agentic Systems</h3>
       <div class="bullet-card">
-        <p class="bullet-text">Designed and delivered, with a cross-functional team, the QuickBooks MCP integration with ChatGPT and Claude in four weeks, enabling conversational financial workflows and establishing Intuit's foundation for external AI-agent interoperability. Designed a federated MCP architecture unifying domain-specific MCP servers behind a single endpoint, reducing duplicate integrations and accelerating adoption across 50+ domain teams. Built governance tooling to enforce MCP standards org-wide across 1000+ developers. Prototyped a RAG-based agentic AI system for automated small-business support.</p>
+        <p class="bullet-text">Designed and delivered, with a cross-functional team, the QuickBooks MCP integration with ChatGPT and Claude in four weeks, enabling conversational financial workflows and establishing Intuit's foundation for external AI-agent interoperability.</p>
       </div>
+      <div class="bullet-card">
+        <p class="bullet-text">Designed a federated MCP architecture unifying domain-specific MCP servers behind a single endpoint, reducing duplicate integrations and accelerating adoption across 50+ domain teams.</p>
+      </div>
+      <div class="bullet-card">
+        <p class="bullet-text">Built governance tooling to enforce MCP standards org-wide across 1000+ developers.</p>
+      </div>
+      <div class="bullet-card">
+        <p class="bullet-text">Prototyped a RAG-based agentic AI system for automated small-business support.</p>
+      </div>
+    </div>
+    <div class="bullets">
       <h3 class="bullet-group-title fade-in">Platform Architecture &amp; Scale</h3>
       <div class="bullet-card">
         <div class="bullet-title">AI-Driven UX Patent</div>
@@ -535,9 +549,20 @@
         <div class="bullet-title">Application Performance</div>
         <p class="bullet-text">Established company-wide user-experience performance standards and observability practices to achieve TP75 2.5s.</p>
       </div>
+    </div>
+    <div class="bullets">
+      <h3 class="bullet-group-title fade-in">Leadership &amp; Influence</h3>
       <div class="bullet-card">
-        <div class="bullet-title">Team Leadership &amp; Talent</div>
-        <p class="bullet-text">Led cross-functional engineering teams across major platform initiatives; established and drove ADR/RFC processes and architecture review forums. Hiring &amp; promotion assessor: hired multiple Staff+ engineers through Intuit's calibrated hiring process; evaluated promotion portfolios and championed 5+ engineers to the next level as a calibration partner to people managers. Drove org-wide adoption of engineering best practices across hundreds of applications and 1000+ engineers, mentoring teams to raise quality, resiliency, and delivery consistency.</p>
+        <p class="bullet-text">Served as technical lead for cross-functional engineering teams across major platform initiatives (AI/agentic systems, the UX platform, resiliency, and product hybridization) - setting technical direction and driving alignment across organizations without formal reporting lines.</p>
+      </div>
+      <div class="bullet-card">
+        <p class="bullet-text">Partnered with people managers on talent: assessed Staff+ candidates through Intuit's calibrated hiring process, evaluated promotion portfolios, and championed 5+ engineers to the next level.</p>
+      </div>
+      <div class="bullet-card">
+        <p class="bullet-text">Established and ran ADR/RFC processes and architecture-review forums adopted across hundreds of applications.</p>
+      </div>
+      <div class="bullet-card">
+        <p class="bullet-text">Mentored and coached engineers across a 1000+ developer org, driving adoption of engineering best practices to raise quality, resiliency, and delivery consistency.</p>
       </div>
     </div>
 
